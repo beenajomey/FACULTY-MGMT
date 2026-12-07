@@ -1,0 +1,31 @@
+{
+  "subjectName": "Artificial Intelligence",
+  "subjectCode": "DEMO-UAI-S7",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S7",
+  "scheme": "KTU 2024 Scheme (sample; verify)",
+  "description": "Introduction to artificial intelligence, intelligent agents, problem-solving and search techniques, knowledge representation, reasoning and selected AI applications.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Artificial Intelligence and Intelligent Agents"
+    },
+    {
+      "id": "module-02",
+      "name": "Problem Solving and Search Strategies"
+    },
+    {
+      "id": "module-03",
+      "name": "Constraint Satisfaction Problems and Game Playing"
+    },
+    {
+      "id": "module-04",
+      "name": "Knowledge Representation and Reasoning"
+    },
+    {
+      "id": "module-05",
+      "name": "Learning and Applications of Artificial Intelligence"
+    }
+  ]
+}

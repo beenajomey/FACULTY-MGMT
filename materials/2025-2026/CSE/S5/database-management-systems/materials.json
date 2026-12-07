@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "title": "Module 1 lecture notes (demo)",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/lecture-notes.md",
+      "description": "Sample notes."
+    },
+    {
+      "title": "Assignment 1 (demo)",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions."
+    },
+    {
+      "title": "Reading list (demo)",
+      "category": "additional-resources",
+      "type": "Reference",
+      "file": "additional-resources/reading-list.txt",
+      "description": "Plain-text sample."
+    },
+    {
+      "title": "Archive demo sample program (demo)",
+      "category": "sample-programs",
+      "type": "Sample program",
+      "file": "sample-programs/archive-demo.sql",
+      "description": "Demo code, previewed safely and never executed."
+    }
+  ]
+}

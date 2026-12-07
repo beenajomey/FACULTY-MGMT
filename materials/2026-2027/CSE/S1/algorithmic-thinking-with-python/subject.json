@@ -1,0 +1,31 @@
+{
+  "subjectName": "Algorithmic Thinking with Python",
+  "subjectCode": "DEMO-ATP-S1",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S1",
+  "scheme": "KTU 2024 Scheme (sample; verify)",
+  "description": "Introduction to computational thinking, problem decomposition, algorithm design and implementation of basic programming concepts using Python.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Computational Thinking and Introduction to Python"
+    },
+    {
+      "id": "module-02",
+      "name": "Data Types, Operators and Control Structures"
+    },
+    {
+      "id": "module-03",
+      "name": "Functions, Strings and Collections"
+    },
+    {
+      "id": "module-04",
+      "name": "File Handling and Exception Handling"
+    },
+    {
+      "id": "module-05",
+      "name": "Problem Solving, Algorithms and Basic Applications"
+    }
+  ]
+}

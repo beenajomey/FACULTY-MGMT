@@ -1,0 +1,31 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-DBMS-S5",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "KTU 2024 Scheme (sample; verify)",
+  "description": "Fundamentals of database systems, data models, relational databases, SQL, database design, normalization, transaction processing and database management.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Database Systems and Data Models"
+    },
+    {
+      "id": "module-02",
+      "name": "Relational Model and Relational Algebra"
+    },
+    {
+      "id": "module-03",
+      "name": "SQL and Database Design"
+    },
+    {
+      "id": "module-04",
+      "name": "Normalization and Transaction Management"
+    },
+    {
+      "id": "module-05",
+      "name": "Concurrency Control, Recovery and Advanced Database Concepts"
+    }
+  ]
+}

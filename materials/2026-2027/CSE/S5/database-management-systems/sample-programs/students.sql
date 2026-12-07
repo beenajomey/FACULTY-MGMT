@@ -1,0 +1,4 @@
+-- DEMONSTRATION MATERIAL: Basic SQL
+CREATE TABLE student (id INT PRIMARY KEY, name VARCHAR(50), dept VARCHAR(10));
+INSERT INTO student VALUES (1,'Sample A','CSE');
+SELECT dept, COUNT(*) FROM student GROUP BY dept;

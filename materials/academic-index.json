@@ -1,0 +1,40 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s7-artificial-intelligence",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S7",
+      "subjectName": "Artificial Intelligence",
+      "subjectCode": "DEMO-UAI-S7",
+      "path": "materials/2026-2027/CSE/S7/artificial-intelligence/"
+    },
+    {
+      "id": "2026-2027-cse-s5-database-management-systems",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-DBMS-S5",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    },
+    {
+      "id": "2026-2027-cse-s1-algorithmic-thinking-with-python",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S1",
+      "subjectName": "Algorithmic Thinking with Python",
+      "subjectCode": "DEMO-ATP-S1",
+      "path": "materials/2026-2027/CSE/S1/algorithmic-thinking-with-python/"
+    },
+    {
+      "id": "2025-2026-cse-s5-database-management-systems",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-DBMS-S5",
+      "path": "materials/2025-2026/CSE/S5/database-management-systems/"
+    }
+  ]
+}
